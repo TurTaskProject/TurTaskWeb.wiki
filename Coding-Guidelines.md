@@ -53,3 +53,7 @@ This is a reST style.
 :raises keyError: raises an exception
 """
 ```
+
+# Type Hinting
+
+Type Hint as much as possible to increase usability.
