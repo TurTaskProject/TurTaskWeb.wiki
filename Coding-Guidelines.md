@@ -1,20 +1,18 @@
 # Introdution
 
-These Guidelines below are coding style guidelines for contributors to this project.
+These guidelines provide coding style recommendations for contributors to this project.
 
 # Python Style Rules
 
 ## General Rule
 
-1. **Indentation**: Use tabs, 1 tap is 4 spaces
+1. **Indentation**: Use tabs; one tab is equivalent to four spaces.
 
-2. **String Quote**: Can use any quote type (", ') but need to use the same quote in every place in the same function or scope.
+2. **String Quote**: You can use either double quotes (") or single quotes (') for strings, but be consistent within the same function or scope.
 
-3. **Line Length**: Maximum line length is *100 characters*.
-  - **Url Comment**: No need to separate URL If it exceeds 100 lines.
-  - **Longer is better**: If It's easier to understand with longer lines, then, keep it long.
-
-# Naming and Docstring Convention
+3. **Line Length**: Keep lines to a maximum of *100 characters*.
+  - **Url Comment**: You don't need to break URLs into separate lines if they exceed 100 characters.
+  - **Longer Line**: If longer lines make the code more understandable, it's acceptable to keep them that way.
 
 ## Naming
 
@@ -54,6 +52,21 @@ This is a reST style.
 """
 ```
 
-# Type Hinting
+## Type Hinting
 
-Type Hint as much as possible to increase usability.
+Use type hints as much as possible to enhance code usability.
+
+## Import Style
+
+Organize your imports in a specific order. Typically, it's recommended to group imports as follows:
+
+- Standard Library imports
+- Third-party library imports
+- Django-related imports
+- DRF-related imports
+- Your project's custom imports
+
+**Wildcard Imports**: *Avoid* using wildcard imports (e.g., `from module import *`)
+
+**Explicit Imports**: Import only the specific classes or functions you need from a module rather than importing the entire module.  
+use `from module import MyClass` instead of `import module`.
