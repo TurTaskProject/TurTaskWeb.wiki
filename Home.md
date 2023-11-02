@@ -9,3 +9,4 @@ This is a wiki of [TurTask](https://github.com/TurTaskProject/TurTaskWeb) projec
 - [Vision Statement](https://github.com/TurTaskProject/TurTaskWiki/blob/main/visionstatement.md)
 - [Requirements](https://github.com/TurTaskProject/TurTaskWiki/blob/main/requirments.md)
 - [Project Board](https://github.com/orgs/TurTaskProject/projects/1)
+- [Coding Guidelines](https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines)
