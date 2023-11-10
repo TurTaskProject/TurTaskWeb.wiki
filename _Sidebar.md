@@ -29,12 +29,12 @@
 [codingguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines
 [contributorguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation
 
-[i1]:
-[i2]:
-[i3]:
-[i4]:
+[i1]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-1
+[i2]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-2
+[i3]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-3
+[i4]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-4
 
-[retro1]:
-[retro2]:
-[retro3]:
-[retro4]:
+[retro1]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-1
+[retro2]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-2
+[retro3]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-3
+[retro4]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-4
