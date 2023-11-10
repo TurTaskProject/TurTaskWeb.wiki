@@ -5,7 +5,7 @@
 
 # Contributing
 
-* [Contributor Guideline](contributorguideline)
+* [Contributor Guideline][contributorguideline]
 * [Coding Guideline][codingguideline]
 
 # Iteration
