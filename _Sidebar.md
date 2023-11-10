@@ -26,7 +26,7 @@
 
 [development]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Developement-Plan
 [vision]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Vision-Statement
-[requirments]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Requirements
+[requirements]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Requirements
 [codingguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines
 [contributorguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation
 [productdevelopment]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development
