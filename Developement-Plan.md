@@ -111,11 +111,65 @@ and an iteration plan is created. A task board and issues are used to record and
 
 ## Technology and Tools
 
-- Python programming language to implement the application.
-- Django web framework.
-  - Django Rest Framework
-- ReactJS
-- GitHub for source code repository, issue tracking, and automatic testing.
-- GitHub Repository Wiki for project documents.
-- Github Project for backlog, task planning, and task board iteration work management.
-- `vscode` for coding.
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Tools and Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Development Environment</td>
+      <td>VSCode</td>
+    </tr>
+    <tr>
+      <td>Programming Languages</td>
+      <td>Python and JavaScript</td>
+    </tr>
+    <tr>
+      <td>Web Frameworks</td>
+      <td>Django</td>
+    </tr>
+    <tr>
+      <td>API Framework</td>
+      <td>Django Rest Framework</td>
+    </tr>
+    <tr>
+      <td>Frontend Framework</td>
+      <td>ReactJS JSX</td>
+    </tr>
+    <tr>
+      <td>CSS Framework</td>
+      <td>Tailwind CSS</td>
+    </tr>
+    <tr>
+      <td>Package Manager</td>
+      <td>PNPM</td>
+    </tr>
+    <tr>
+      <td>Build Tool</td>
+      <td>Vite</td>
+    </tr>
+    <tr>
+      <td>Cloud Storage</td>
+      <td>Amazon S3</td>
+    </tr>
+    <tr>
+      <td>Hosting Platform</td>
+      <td>Heroku and Vercel</td>
+    </tr>
+    <tr>
+      <td>Version Control</td>
+      <td>GitHub</td>
+    </tr>
+    <tr>
+      <td>Continuous Integration</td>
+      <td>GitHub Actions</td>
+    </tr>
+    <tr>
+      <td>AI Tools</td>
+      <td>GitHub Copilot and ChatGPT</td>
+    </tr>
+  </tbody>
+</table>
