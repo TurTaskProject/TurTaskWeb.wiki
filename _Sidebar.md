@@ -22,9 +22,9 @@
 * [Retrospective 4][retro4]
 
 
-[development]: https://github.com/TurTaskProject/TurTaskWiki/blob/main/development.md
-[vision]: https://github.com/TurTaskProject/TurTaskWiki/blob/main/visionstatement.md
-[requirments]: https://github.com/TurTaskProject/TurTaskWiki/blob/main/requirments.md
+[development]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Developement-Plan
+[vision]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Vision-Statement
+[requirments]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Requirements
 [guideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines
 
 [i1]:
