@@ -70,3 +70,7 @@ Organize your imports in a specific order. Typically, it's recommended to group 
 
 **Explicit Imports**: Import only the specific classes or functions you need from a module rather than importing the entire module.  
 use `from module import MyClass` instead of `import module`.
+
+## Code Formatter
+
+We will only format *.js or *.jsx files with [Prettier](https://prettier.io/)
