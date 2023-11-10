@@ -1,0 +1,1 @@
+You can navigate through this wiki with a sidebar **on the right**😉
