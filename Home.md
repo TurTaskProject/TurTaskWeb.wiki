@@ -1,12 +1,28 @@
-# Welcome to the TurTaskWeb wiki!
+# Welcome to the TurTaskWeb Wiki!
 
-This is a wiki of [TurTask](https://github.com/TurTaskProject/TurTaskWeb) project.
+This is [TurTask](https://github.com/TurTaskProject/TurTaskWeb) developer's wiki.
 
-## Contents
+First of all, **please visit [Contributing Guideline](https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation) and [Coding Style Guideline](https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines)**.
 
-- [Main Repository](https://github.com/TurTaskProject/TurTaskWeb)
-- [Development Plan](https://github.com/TurTaskProject/TurTaskWiki/blob/main/development.md)
-- [Vision Statement](https://github.com/TurTaskProject/TurTaskWiki/blob/main/visionstatement.md)
-- [Requirements](https://github.com/TurTaskProject/TurTaskWiki/blob/main/requirments.md)
-- [Project Board](https://github.com/orgs/TurTaskProject/projects/1)
-- [Coding Guidelines](https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines)
+
+## Vision and Development Plan
+- [Development Plan](https://github.com/TurTaskProject/TurTaskWeb/wiki/Developement-Plan)
+- [Vision Statement](https://github.com/TurTaskProject/TurTaskWeb/wiki/Vision-Statement)
+ 
+## Iteration and Retrospective
+
+#### Iteration 1
+- [Iteration 1](https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-1)
+- [Retrospective 1](https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-1)
+
+#### Iteration 2
+- [Iteration 2](https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-2)
+- [Retrospective 2](https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-2)
+
+#### Iteration 3
+- [Iteration 3](https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-3)
+- [Retrospective 3](https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-3)
+
+#### Iteration 4
+- [Iteration 4](https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-4)
+- [Retrospective 4](https://github.com/TurTaskProject/TurTaskWeb/wiki/Retrospective-of-Iteration-4)
