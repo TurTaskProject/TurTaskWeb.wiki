@@ -5,7 +5,8 @@
 
 # Contributing
 
-* [Coding Guideline][guideline]
+* [Contributor Guideline](contributorguideline)
+* [Coding Guideline][codingguideline]
 
 # Iteration
 
@@ -25,7 +26,8 @@
 [development]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Developement-Plan
 [vision]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Vision-Statement
 [requirments]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Requirements
-[guideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines
+[codingguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines
+[contributorguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation
 
 [i1]:
 [i2]:
