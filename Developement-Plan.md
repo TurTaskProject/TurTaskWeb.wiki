@@ -132,6 +132,10 @@ and an iteration plan is created. A task board and issues are used to record and
       <td>Django</td>
     </tr>
     <tr>
+      <td>Database</td>
+      <td>PostgresSQL</td>
+    </tr>
+    <tr>
       <td>API Framework</td>
       <td>Django Rest Framework</td>
     </tr>
