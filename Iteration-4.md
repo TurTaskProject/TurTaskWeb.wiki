@@ -1,0 +1,74 @@
+
+## Goals
+
+Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retrieve data from DRF to show on those board, Now, User must be able to do CRUD on their tasks and develope Eisenhower Matrix UI. Google Calendar API will be able to retrieve data from DRF**
+
+
+## Feature
+
+#### Backend
+<table>
+    <thead>
+        <tr>
+            <th>Task</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Provide API endpoints for data to show on Kanban and Calendar</td>
+            <td>Write API endpoint for DRF to provide data for React</td>
+        </tr>
+        <tr>
+            <td>Provide API for analytic data</td>
+            <td>To use with dashboard, It need to provide various analytic data such as finish rate, streak of habits</td>
+        </tr>
+        <tr>
+            <td>Provide API endpoints for Habit and Recurrence Tasks</td>
+            <td>Currently, we have only Todo tasks API, implement more API</td>
+        </tr>
+    </tbody>
+</table>
+
+#### Frontend 
+<table>
+    <thead>
+        <tr>
+            <th>Task</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Kanban and Calendar UI</td>
+            <td>Kanban and Calendar will be 90-100% finished</td>
+        </tr>
+        <tr>
+            <td>Retrieve Data from tasks API endpoint and Transform into JS data</td>
+            <td>Tranfrom Json Data into JS format to use with FullCalendar and put in Kanban</td>
+        </tr>
+        <tr>
+            <td>Add other functionality components such as button to add tasks</td>
+            <td>To add tasks, we need button to create new tasks and add action that will popup a modal to update tasks If user click on task card in Kanban</td>
+        </tr>
+    </tbody>
+</table>
+
+#### Additional
+
+<table>
+    <thead>
+        <tr>
+            <th>Refactoring Code and Clean some duplicate codes</th>
+        </tr>
+    </thead>
+</table>
+
+## Criteria
+
+- [ ] 90-100% Kanban + Calendar UI
+- [ ] Can retreive tasks data from DRF and show on Calendar and Kanban
+- [ ] 30-40% of Eisenhower Matrix
+- [ ] Write task from ours model on google calendar
+- [ ] Refactoring 70-80% of code, apply Prettier Formatter for JS
+- [ ] API endpoints for User's analytic
