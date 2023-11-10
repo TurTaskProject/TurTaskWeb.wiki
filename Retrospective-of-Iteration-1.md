@@ -1,5 +1,3 @@
-## Retrospective
-
 ### What Went Well
 - Completed all planned within the iteration.
 - Successfully designed database model and UI.
