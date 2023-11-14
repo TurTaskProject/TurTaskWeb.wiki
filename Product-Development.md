@@ -41,4 +41,7 @@
 
 ## Implementation Details
 
-### Domain Model and Class Diagram
+### Domain Model
+
+![DomainModel](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/77001a2b-d99e-4481-b19c-537f5861631c)
+
