@@ -2,6 +2,8 @@
 * [Vision Statement][vision]
 * [Development][development]
 * [Product Development][productdevelopment]
+  * [User Stories and Use Case Diagram][ucd]
+  * [Database Design][databasedesign]
 * [Project Requirment][requirements]
 
 # Contributing
@@ -32,6 +34,9 @@
 [codingguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines
 [contributorguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation
 [productdevelopment]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development
+
+[ucd]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development#user-stories
+[databasedesign]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development#database-design
 
 [i1]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-1
 [i2]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Iteration-2
