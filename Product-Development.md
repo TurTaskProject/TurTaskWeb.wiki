@@ -41,7 +41,11 @@
 
 ## Implementation Details
 
-### Domain Model
+### Conceptual Diagram
 
-![DomainModel](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/77001a2b-d99e-4481-b19c-537f5861631c)
+![ISP 2023 TurTask Project Design - Conceptual](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/bc0de297-6ac1-47d1-a541-ed53501e5ce0)
+
+### ER Diagram
+
+![ISP 2023 TurTask Project Design - ER Diagram](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/d8eb874e-7d46-4cc3-9186-9cf317ec32a4)
 
