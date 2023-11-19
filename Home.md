@@ -2,7 +2,7 @@
 
 This is [TurTask](https://github.com/TurTaskProject/TurTaskWeb) developer's wiki.
 
-First of all, **please visit [Contributing Guideline](https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation) and [Coding Style Guideline](https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines)**.
+First of all, **please visit [Contributing Guideline](https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation), [Coding Style Guideline](https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines), and [How to setup project for local development](https://github.com/TurTaskProject/TurTaskWeb/wiki/Project-Setup-For-Development)**.
 
 
 ## Vision and Development Plan
