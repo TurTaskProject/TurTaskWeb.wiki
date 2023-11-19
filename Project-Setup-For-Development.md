@@ -2,12 +2,24 @@
 
 Here is the overview of the steps to install and run this project locally.
 
+**Backend**
+
 1. Install `Python`
 2. Install `NodeJS` and pnpm via npm
 3. Install `PostgreSQL` via `docker` or `installer`
 4. Setup Google Google Cloud Project, Oauth Consent, and get Google API Client ID and Secret
 5. Set up Amazon S3 Bucket and get Amazon S3 Access Key and Secret  
 6. Setup Django Project, and development environment
+
+**Frontend**
+1. Run `pnpm` to install dependencies in /frontend
+```bash
+pnpm install
+```
+2. Start React app
+```bash
+pnpm dev
+```
 
 **If you've already installed `Python`and `NodeJS`, you can skip to [Install PostgreSQL](https://github.com/TurTaskProject/TurTaskWeb/wiki/Project-Setup-For-Development#install-postgresql)**
 
