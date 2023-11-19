@@ -8,7 +8,7 @@ First of all, **please visit [Contributing Guideline](https://github.com/TurTask
 ## Vision and Development Plan
 - [Development Plan](https://github.com/TurTaskProject/TurTaskWeb/wiki/Developement-Plan)
 - [Vision Statement](https://github.com/TurTaskProject/TurTaskWeb/wiki/Vision-Statement)
-- [Product Development](https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development)
+- [Product Development (Database and Event Design)](https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development)
  
 ## Iteration and Retrospective
 
