@@ -1,3 +1,9 @@
+## Overview
+
+The project design includes both UX/UI, backend, and database design.
+
+We use [Lucidchart](https://www.lucidchart.com) as a tool to draw all of these diagrams. [**Click here to visit our design page**](https://lucid.app/lucidchart/03b2dfd6-8462-4fc6-a518-181710407b78/edit?invitationId=inv_6d847984-2340-4755-9cee-4db6a5b75855)
+
 ## User Stories
 
 <table>
@@ -39,7 +45,11 @@
     </tbody>
 </table>
 
-## Implementation Details
+### Use Case Diagram
+
+![ISP 2023 TurTask Project Design - UCD](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/e6e5b2e1-3489-4ddb-8007-2263f51102da)
+
+## Database Design
 
 ### Conceptual Diagram
 
@@ -48,4 +58,9 @@
 ### ER Diagram
 
 ![ISP 2023 TurTask Project Design - ER Diagram](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/d8eb874e-7d46-4cc3-9186-9cf317ec32a4)
+
+### Tasks UML Class Diagram
+
+![ISP 2023 TurTask Project Design - Task UML](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/3d9f6de1-7489-45b4-a01a-3f45929bd98b)
+
 
