@@ -10,6 +10,7 @@
 
 * [Contributor Guideline][contributorguideline]
 * [Coding Guideline][codingguideline]
+* [How to setup project for local development][localsetup]
 
 # Iteration
 
@@ -34,6 +35,7 @@
 [codingguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Coding-Guidelines
 [contributorguideline]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Contributor-Documentation
 [productdevelopment]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development
+[localsetup]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Project-Setup-For-Development
 
 [ucd]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development#user-stories
 [databasedesign]: https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development#database-design
