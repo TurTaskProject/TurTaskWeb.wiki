@@ -58,8 +58,10 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
             </td>
         </tr>
         <tr>
-            <td>Add other functionality components such as button to add tasks</td>
-            <td>To add tasks, we need button to create new tasks and add action that will popup a modal to update tasks If user click on task card in Kanban</td>
+            <td>Visual Representation for dashboard</td>
+            <td>- Design an aesthetically pleasing dashboard with charts or graphs.
+               <br>- Use cards or panels to organize information.</br>
+            </td>
         </tr>
     </tbody>
 </table>
