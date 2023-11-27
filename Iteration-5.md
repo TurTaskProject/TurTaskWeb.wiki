@@ -24,12 +24,14 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
             </td>
         </tr>
         <tr>
-            <td>Provide API for analytic data</td>
-            <td>To use with dashboard, It need to provide various analytic data such as finish rate, streak of habits</td>
+            <td>User Authentication</td>
+            <td>- Ensure that only authenticated users can access the home page.</td>
         </tr>
         <tr>
-            <td>Provide API endpoints for Habit and Recurrence Tasks</td>
-            <td>Currently, we have only Todo tasks API, implement more API</td>
+            <td>Data Retrieval</td>
+            <td>- Implement backend logic to fetch and display relevant data.
+               <br>- Ensure data security and access control.</br>
+            </td>
         </tr>
     </tbody>
 </table>
