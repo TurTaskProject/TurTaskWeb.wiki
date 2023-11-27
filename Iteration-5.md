@@ -76,9 +76,9 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
 
 ## Criteria
 
-- [ ] 90-100% Kanban + Calendar UI
+- [x] 90-100% Kanban + Calendar UI
 - [x] Can retreive tasks data from DRF and show on Calendar and Kanban
 - [x] 30-40% of Eisenhower Matrix
-- [ ] Write task from ours model on google calendar
+- [x] Write task from ours model on google calendar
 - [x] Refactoring 70-80% of code, apply Prettier Formatter for JS
 - [ ] API endpoints for User's analytic
