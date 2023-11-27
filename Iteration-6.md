@@ -43,23 +43,15 @@ Address and correct any percentage-related issues within the application.**
     </thead>
     <tbody>
         <tr>
-            <td>Enhance User Interface</td>
-            <td>- Use responsive design principles for various screen sizes.
-                <br>- Add clear error messages for incorrect login attempts.</br> 
-                <br>- Implement password strength validation.</br>
-                <br>- Include "Remember Me" and "Forgot Password" functionalities.</br>
+            <td>Deploy the frontend using Vercel.</td>
+            <td>- Ensure Vercel account is set up.
+                <br>- Configure deployment settings.</br> 
             </td>
         </tr>
         <tr>
-            <td>Welcome Message and navigation</td>
-            <td>- Design a welcoming home page with a user-friendly message.
-                <br>- Include a navigation bar to easily access other sections.</br>
-            </td>
-        </tr>
-        <tr>
-            <td>Visual Representation for dashboard</td>
-            <td>- Design an aesthetically pleasing dashboard with charts or graphs.
-               <br>- Use cards or panels to organize information.</br>
+            <td>Dashboard Features</td>
+            <td>- Aesthetics are enhanced with a consistent design.
+                <br>- Users can customize dashboard layouts or themes.</br>
             </td>
         </tr>
     </tbody>
