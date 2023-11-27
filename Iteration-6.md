@@ -18,15 +18,11 @@ Address and correct any percentage-related issues within the application.**
     </thead>
     <tbody>
         <tr>
-            <td>Security for login</td>
+            <td>Deploy the backend using Railway</td>
             <td>
-                 - Ensure secure password hashing.
-                 <br>- lockout mechanisms, and secure session management.</br>
+                 - Ensure Railway account is set up.
+                 <br>- Configure deployment settings.</br>
             </td>
-        </tr>
-        <tr>
-            <td>User Authentication</td>
-            <td>- Ensure that only authenticated users can access the home page.</td>
         </tr>
         <tr>
             <td>Data Retrieval</td>
