@@ -53,8 +53,9 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
         </tr>
         <tr>
             <td>Welcome Message and navigation</td>
-            <td>- Design a welcoming home page with a user-friendly message.</td>
-              <br>- Include a navigation bar to easily access other sections.</br>
+            <td>- Design a welcoming home page with a user-friendly message.
+                <br>- Include a navigation bar to easily access other sections.</br>
+            </td>
         </tr>
         <tr>
             <td>Add other functionality components such as button to add tasks</td>
