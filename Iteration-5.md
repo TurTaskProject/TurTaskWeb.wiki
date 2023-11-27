@@ -17,7 +17,11 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
     <tbody>
         <tr>
             <td>Security Measures</td>
-            <td>- Implement secure password hashing.&nbsp- Set up account lockout mechanisms for multiple failed login attempts.&nbsp- Ensure secure session management.</td>
+            <td>
+                 <br>- Implement secure password hashing.</br>
+                 <br>- Set up account lockout mechanisms for multiple failed login attempts.</br>
+                 <br>- Ensure secure session management.</br>
+            </td>
         </tr>
         <tr>
             <td>Provide API for analytic data</td>
