@@ -45,7 +45,10 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
     <tbody>
         <tr>
             <td>Enhance User Interface</td>
-            <td>Use responsive design principles for various screen sizes.<br>Add clear error messages for incorrect login attempts.</br><br>Implement password strength validation.</br><br>Include "Remember Me" and "Forgot Password" functionalities.</br>
+            <td>Use responsive design principles for various screen sizes.
+                <br>Add clear error messages for incorrect login attempts.</br> 
+                <br>Implement password strength validation.</br>
+                <br>Include "Remember Me" and "Forgot Password" functionalities.</br>
             </td>
         </tr>
         <tr>
