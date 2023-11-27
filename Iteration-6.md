@@ -18,11 +18,10 @@ Address and correct any percentage-related issues within the application.**
     </thead>
     <tbody>
         <tr>
-            <td>Security Measures</td>
+            <td>Security for login</td>
             <td>
-                 - Implement secure password hashing.
-                 <br>- Set up account lockout mechanisms for multiple failed login attempts.</br>
-                 <br>- Ensure secure session management.</br>
+                 - Ensure secure password hashing.
+                 <br>- lockout mechanisms, and secure session management.</br>
             </td>
         </tr>
         <tr>
