@@ -1,5 +1,3 @@
-# Will add after Iteration 4
-
 ### What Went Well
 - Successful implementation of Kanban and Calendar UI.
 - Data retrieval from DRF to populate Kanban and Calendar.
