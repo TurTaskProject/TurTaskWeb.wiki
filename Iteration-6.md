@@ -1,7 +1,9 @@
 
 ## Goals
 
-Goal of this Iteration is to **enhancing the login page + adding a home page and dashboard UI**
+Goal of this Iteration is to **Successfully deploy the frontend using Vercel and the backend using Railway.
+Ensure the deployed application is accessible and functions as expected + complete all pending dashboard features.
+Address and correct any percentage-related issues within the application.**
 
 
 ## Feature
