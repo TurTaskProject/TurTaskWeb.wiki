@@ -1,7 +1,7 @@
 
 ## Goals
 
-Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retrieve data from DRF to show on those board, Now, User must be able to do CRUD on their tasks and develope Eisenhower Matrix UI. Google Calendar API will be able to retrieve data from DRF**
+Goal of this Iteration is to **enhancing the login page + adding a home page and dashboard UI**
 
 
 ## Feature
