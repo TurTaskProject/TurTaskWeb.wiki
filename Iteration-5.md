@@ -44,8 +44,9 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
     </thead>
     <tbody>
         <tr>
-            <td>Kanban and Calendar UI</td>
-            <td>Kanban and Calendar will be 90-100% finished</td>
+            <td>Enhance User Interface</td>
+            <td>Use responsive design principles for various screen sizes.<br>Add clear error messages for incorrect login attempts.</br><br>Implement password strength validation.</br><br>Include "Remember Me" and "Forgot Password" functionalities.</br>
+            </td>
         </tr>
         <tr>
             <td>Retrieve Data from tasks API endpoint and Transform into JS data</td>
