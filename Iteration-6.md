@@ -25,9 +25,9 @@ Address and correct any percentage-related issues within the application.**
             </td>
         </tr>
         <tr>
-            <td>Data Retrieval</td>
-            <td>- Implement backend logic to fetch and display relevant data.
-               <br>- Ensure data security and access control.</br>
+            <td>API for collect information of user</td>
+            <td>- collect todo for each day (In the week)
+               <br>- collect todo that completed in last week and all the day</br>
             </td>
         </tr>
     </tbody>
