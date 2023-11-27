@@ -52,8 +52,9 @@ Goal of this Iteration is to **Finish Kanban and Calendar UI + Can fully retriev
             </td>
         </tr>
         <tr>
-            <td>Retrieve Data from tasks API endpoint and Transform into JS data</td>
-            <td>Tranfrom Json Data into JS format to use with FullCalendar and put in Kanban</td>
+            <td>Welcome Message and navigation</td>
+            <td>- Design a welcoming home page with a user-friendly message.</td>
+            <br>- Include a navigation bar to easily access other sections.</br>
         </tr>
         <tr>
             <td>Add other functionality components such as button to add tasks</td>
