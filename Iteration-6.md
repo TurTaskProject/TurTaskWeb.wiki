@@ -69,7 +69,7 @@ Address and correct any percentage-related issues within the application.**
 
 ## Criteria
 
-- [x] Write a user profile
+- [x] Write a user profile and setting profile system
 - [x] Write dashboard features
 - [x] 90-100 % of login/registration page
 - [x] API endpoints for User's analytic
