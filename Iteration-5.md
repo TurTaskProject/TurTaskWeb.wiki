@@ -80,6 +80,7 @@ Goal of this Iteration is to **enhancing the login page + adding a home page and
 
 ## Criteria
 
+- [x] 90-100% Kanban + Calendar UI
 - [x] 90-100% of home page
 - [x] 90-100% of Eisenhower Matrix
 - [x] Implement dashboard logic
