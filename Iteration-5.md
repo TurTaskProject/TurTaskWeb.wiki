@@ -80,9 +80,8 @@ Goal of this Iteration is to **enhancing the login page + adding a home page and
 
 ## Criteria
 
-- [x] 90-100% Kanban + Calendar UI
-- [x] Can retreive tasks data from DRF and show on Calendar and Kanban
-- [x] 30-40% of Eisenhower Matrix
-- [x] Write task from ours model on google calendar
-- [x] Refactoring 70-80% of code, apply Prettier Formatter for JS
+- [x] 90-100% of home page
+- [x] 90-100% of Eisenhower Matrix
+- [x] Implement dashboard logic
+- [x] 70-80 % of login/registration page
 - [ ] API endpoints for User's analytic
