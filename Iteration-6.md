@@ -69,11 +69,9 @@ Address and correct any percentage-related issues within the application.**
 
 ## Criteria
 
-- [x] 90-100% Kanban + Calendar UI
-- [x] Can retreive tasks data from DRF and show on Calendar and Kanban
-- [x] 30-40% of Eisenhower Matrix
-- [x] Write task from ours model on google calendar
-- [x] Refactoring 70-80% of code, apply Prettier Formatter for JS
+- [x] Write a user profile
+- [x] Write dashboard features
+- [x] 90-100 % of login/registration page
 - [x] API endpoints for User's analytic
 - [x] Deploy both frontend and backend
 - [ ] Fix bugs
