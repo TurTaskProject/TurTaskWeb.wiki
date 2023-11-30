@@ -9,6 +9,7 @@ First of all, **please visit [Contributing Guideline](https://github.com/TurTask
 - [Development Plan](https://github.com/TurTaskProject/TurTaskWeb/wiki/Developement-Plan)
 - [Vision Statement](https://github.com/TurTaskProject/TurTaskWeb/wiki/Vision-Statement)
 - [Product Development (Database and Event Design)](https://github.com/TurTaskProject/TurTaskWeb/wiki/Product-Development)
+- [Presentation Slide](https://www.canva.com/design/DAF1Vi2nJyc/sRyt32jeQBSQ9r2y0cRZ3g/view)
  
 ## Iteration and Retrospective
 
