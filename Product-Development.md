@@ -55,6 +55,10 @@ We use [Lucidchart](https://www.lucidchart.com) as a tool to draw all of these d
 
 ![ISP 2023 TurTask Project Design - Conceptual](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/bc0de297-6ac1-47d1-a541-ed53501e5ce0)
 
+### UML Class Diagram
+
+![ISP 2023 TurTask Project Design - UML](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/eb820fdc-772b-40b8-9d4a-8f5ffeb277eb)
+
 ### ER Diagram
 
 ![ISP 2023 TurTask Project Design - ER Diagram](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/d8eb874e-7d46-4cc3-9186-9cf317ec32a4)
@@ -62,5 +66,4 @@ We use [Lucidchart](https://www.lucidchart.com) as a tool to draw all of these d
 ### Tasks UML Class Diagram
 
 ![ISP 2023 TurTask Project Design - Task UML](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/3d9f6de1-7489-45b4-a01a-3f45929bd98b)
-
 
