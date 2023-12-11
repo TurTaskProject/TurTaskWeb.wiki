@@ -49,6 +49,11 @@ We use [Lucidchart](https://www.lucidchart.com) as a tool to draw all of these d
 
 ![ISP 2023 TurTask Project Design - UCD](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/e6e5b2e1-3489-4ddb-8007-2263f51102da)
 
+### Event Design
+## User Creation Sequence Diagram
+
+![User Creation Sequence Diagram](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/f861964e-6916-4e5e-a1ae-bc64dcd4f1f7)
+
 ## Database Design
 
 ### Conceptual Diagram
