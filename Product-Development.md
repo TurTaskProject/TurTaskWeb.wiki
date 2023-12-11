@@ -54,6 +54,11 @@ We use [Lucidchart](https://www.lucidchart.com) as a tool to draw all of these d
 
 ![User Creation Sequence Diagram](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/f861964e-6916-4e5e-a1ae-bc64dcd4f1f7)
 
+## Task/Kanban Sync
+
+![ISP 2023 TurTask Project Design Task/Kanban Sync](https://github.com/TurTaskProject/TurTaskWeb/assets/22256420/adb6e63e-5b7c-4778-bb42-6504182f6fcd)
+
+
 ## Database Design
 
 ### Conceptual Diagram
