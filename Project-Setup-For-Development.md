@@ -174,6 +174,7 @@ Generate` Secret key` from  [Djecrety](https://djecrety.ir/)
 2. Migrate database then runserver
 ```bash
 python manage.py migrate
+python manage.py createcachetable {DB_NAME}_cache // DB_NAME is same same as name of your created database
 python manage.py runserver
 ```
 
